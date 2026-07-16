@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/Daniel/.codex/visualizations/2026/07/13/019f5a67-50d9-7362-8be2-20c693cc65f1/industrial-machine-learning-project/mlflow/artifacts/models/m-09981e8cf66841b284b533f9a870fa12/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.12.13
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.14.0
+model_id: m-09981e8cf66841b284b533f9a870fa12
+model_size_bytes: 105288
+model_uuid: m-09981e8cf66841b284b533f9a870fa12
+prompts: null
+run_id: 78bcb9a6be21416893842394a6dd7720
+utc_time_created: '2026-07-14 07:59:17.608880'

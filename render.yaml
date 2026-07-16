@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: responsible-bike-sharing-risk-demo
+    runtime: python
+    buildCommand: pip install -r demo_app/requirements.txt
+    startCommand: python demo_app/server.py --host 0.0.0.0 --port $PORT
+    plan: free
+

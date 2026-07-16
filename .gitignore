@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Generated scratch files used while building the final presentation.
+work/
+
+# Rendered slide images can be regenerated from the PowerPoint.
+outputs/final_presentation/ResponsibleBikeSharing_IML_Final_Pitch/
+*.inspect.ndjson

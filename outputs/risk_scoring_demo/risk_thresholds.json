@@ -1,0 +1,7 @@
+{
+  "medium_threshold": 0.36387695231036155,
+  "high_threshold": 0.8133546777976758,
+  "source": "test-set logistic_regression_score quantiles",
+  "medium_rule": "score >= median test score",
+  "high_rule": "score >= 80th percentile test score"
+}

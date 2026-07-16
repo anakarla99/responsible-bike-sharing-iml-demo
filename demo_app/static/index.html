@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ResponsibleBikeSharing Risk Demo</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Industrial Machine Learning Demo</p>
+          <h1>ResponsibleBikeSharing Risk Console</h1>
+        </div>
+        <div class="status" id="status">Connecting...</div>
+      </header>
+
+      <section class="hero-grid">
+        <article class="problem-panel">
+          <p class="section-label">Problem</p>
+          <h2>Can a P2P bike-sharing app protect private bike owners?</h2>
+          <p id="summary-copy">
+            The demo estimates unsafe return risk and turns the score into a return-flow action.
+          </p>
+          <p class="data-note">
+            Historical model data: complete 2024 bicycle-theft proxy dataset. Demo input: current app-style return location and date/time.
+          </p>
+        </article>
+
+        <article class="score-panel">
+          <div class="panel-header">
+            <div>
+              <p class="section-label">Model Output</p>
+              <h2 id="tier-title">High risk</h2>
+            </div>
+            <div class="risk-number" id="risk-number">--%</div>
+          </div>
+
+          <div class="gauge" aria-label="risk score">
+            <div class="gauge-fill" id="gauge-fill"></div>
+          </div>
+
+          <p class="action-copy" id="action-copy">Loading recommendation...</p>
+          <dl class="context-grid">
+            <div>
+              <dt>Return place</dt>
+              <dd id="location-name">--</dd>
+            </div>
+            <div>
+              <dt>Return timing</dt>
+              <dd id="timing-context">--</dd>
+            </div>
+            <div>
+              <dt>Proxy cell</dt>
+              <dd id="grid-cell">--</dd>
+            </div>
+            <div>
+              <dt>Prior month thefts</dt>
+              <dd id="prior-month">--</dd>
+            </div>
+            <div>
+              <dt>Prior 3 months</dt>
+              <dd id="prior-three">--</dd>
+            </div>
+            <div>
+              <dt>Model source</dt>
+              <dd id="model-source">--</dd>
+            </div>
+          </dl>
+        </article>
+      </section>
+
+      <section class="workspace">
+        <article class="controls-panel">
+          <div class="panel-header compact">
+            <div>
+              <p class="section-label">Return Context</p>
+              <h2>Choose location and timing</h2>
+            </div>
+          </div>
+
+          <label class="field">
+            <span>Return location</span>
+            <select id="location"></select>
+          </label>
+
+          <p class="location-note" id="location-note">Pick a return place to score.</p>
+
+          <label class="field">
+            <span>Return date and time</span>
+            <input id="return-datetime" type="datetime-local" />
+          </label>
+
+          <button id="score-button" class="primary-button">Score return</button>
+        </article>
+
+        <article class="mlflow-panel">
+          <div class="panel-header compact">
+            <div>
+              <p class="section-label">MLflow Model Comparison</p>
+              <h2>Logistic regression is the selected model</h2>
+            </div>
+          </div>
+          <div class="metric-cards" id="metric-cards"></div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Model</th>
+                  <th>F1</th>
+                  <th>ROC-AUC</th>
+                  <th>Avg precision</th>
+                  <th>Precision@Top20%</th>
+                </tr>
+              </thead>
+              <tbody id="metrics-table"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <section class="bottom-grid">
+        <article class="economics-panel">
+          <div class="panel-header compact">
+            <div>
+              <p class="section-label">Business Value</p>
+              <h2>Risk scoring needs enough volume to pay off</h2>
+            </div>
+          </div>
+          <div class="economic-bars" id="economic-bars"></div>
+        </article>
+
+        <article class="decision-panel">
+          <p class="section-label">Final Recommendation</p>
+          <h2>Build the app, but make owner protection first-class.</h2>
+          <p>
+            The first production model should be interpretable, trained on real app outcomes,
+            and used to target verification instead of adding friction to everyone.
+          </p>
+          <div class="pill-row">
+            <span>No demographics</span>
+            <span>Chronological split</span>
+            <span>MLflow tracked</span>
+            <span>Product action</span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

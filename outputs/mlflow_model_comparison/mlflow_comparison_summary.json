@@ -1,0 +1,25 @@
+{
+  "tracking_uri": "sqlite:///C:/Users/Daniel/.codex/visualizations/2026/07/13/019f5a67-50d9-7362-8be2-20c693cc65f1/industrial-machine-learning-project/mlflow/mlflow.db",
+  "artifact_location": "file:///C:/Users/Daniel/.codex/visualizations/2026/07/13/019f5a67-50d9-7362-8be2-20c693cc65f1/industrial-machine-learning-project/mlflow/artifacts",
+  "experiment_name": "ResponsibleBikeSharing risk scoring",
+  "input_file": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\data\\processed\\grid_month_bicycle_theft_risk_2024.csv",
+  "train_months": [
+    "2024-01",
+    "2024-09"
+  ],
+  "test_months": [
+    "2024-10",
+    "2024-12"
+  ],
+  "train_rows": 1980,
+  "test_rows": 660,
+  "train_positive_rows": 540,
+  "test_positive_rows": 168,
+  "best_model_by_average_precision": "logistic_regression",
+  "outputs": {
+    "metrics": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\outputs\\mlflow_model_comparison\\model_comparison_metrics.csv",
+    "predictions": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\outputs\\mlflow_model_comparison\\model_comparison_predictions.csv",
+    "feature_importances": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\outputs\\mlflow_model_comparison\\all_feature_importances.csv",
+    "models": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\models"
+  }
+}

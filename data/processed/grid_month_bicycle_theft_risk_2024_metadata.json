@@ -1,0 +1,20 @@
+{
+  "source_file": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\data\\raw\\uk_police_bicycle_theft_2024-01_to_2024-12.csv",
+  "output_file": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\data\\processed\\grid_month_bicycle_theft_risk_2024.csv",
+  "row_count": 2640,
+  "grid_rows": 11,
+  "grid_cols": 20,
+  "month_count": 12,
+  "cell_size_degrees": 0.005,
+  "high_risk_quantile": 0.8,
+  "high_risk_count_threshold": 2,
+  "positive_target_rows": 708,
+  "target_definition": "is_high_risk = 1 when bicycle_theft_count is greater than or equal to the selected quantile threshold.",
+  "leakage_warning": "Do not use bicycle_theft_count as a feature when training a model to predict is_high_risk. Use lag/context features instead.",
+  "limitations": [
+    "This is a proxy risk table based on reported bicycle thefts in London.",
+    "It is not Lausanne data.",
+    "It is not ResponsibleBikeSharing reservation outcome data.",
+    "Locations are approximate according to the source API."
+  ]
+}

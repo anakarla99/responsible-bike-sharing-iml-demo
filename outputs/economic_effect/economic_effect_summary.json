@@ -1,0 +1,10 @@
+{
+  "metrics_file": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\outputs\\mlflow_model_comparison\\model_comparison_metrics.csv",
+  "model_used": "logistic_regression",
+  "economic_formula": "net_effect = avoided_loss - intervention_cost - model_operating_cost - user_friction_cost",
+  "scenario_count": 3,
+  "outputs": {
+    "csv": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\outputs\\economic_effect\\economic_effect_scenarios.csv",
+    "json": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\outputs\\economic_effect\\economic_effect_scenarios.json"
+  }
+}

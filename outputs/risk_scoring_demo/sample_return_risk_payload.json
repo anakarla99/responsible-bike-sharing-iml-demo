@@ -1,0 +1,58 @@
+{
+  "important_limitation": "This demo uses a London proxy model, not real Lausanne/ResponsibleBikeSharing data.",
+  "model": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\models\\logistic_regression.pkl",
+  "thresholds": {
+    "medium_threshold": 0.36387695231036155,
+    "high_threshold": 0.8133546777976758,
+    "source": "test-set logistic_regression_score quantiles",
+    "medium_rule": "score >= median test score",
+    "high_rule": "score >= 80th percentile test score"
+  },
+  "cases": [
+    {
+      "demo_case": "low-risk example",
+      "return_month": "2024-12",
+      "return_lat": 51.4825,
+      "return_lon": -0.1625,
+      "grid_cell_id": "00_01",
+      "risk_score": 0.016685590433835783,
+      "risk_tier": "low",
+      "recommended_action": "Accept normal return flow.",
+      "prior_month_theft_count": 0,
+      "prior_3_month_theft_count": 0,
+      "cumulative_prior_theft_count": 0,
+      "observed_current_month_theft_count": 0,
+      "distance_to_sample_center_km": 3.9351
+    },
+    {
+      "demo_case": "medium-risk example",
+      "return_month": "2024-11",
+      "return_lat": 51.4925,
+      "return_lon": -0.0825,
+      "grid_cell_id": "02_17",
+      "risk_score": 0.3656084205735451,
+      "risk_tier": "medium",
+      "recommended_action": "Accept return with return photo and clear responsibility reminder.",
+      "prior_month_theft_count": 1,
+      "prior_3_month_theft_count": 3,
+      "cumulative_prior_theft_count": 9,
+      "observed_current_month_theft_count": 0,
+      "distance_to_sample_center_km": 2.9986
+    },
+    {
+      "demo_case": "high-risk example",
+      "return_month": "2024-10",
+      "return_lat": 51.5125,
+      "return_lon": -0.1275,
+      "grid_cell_id": "06_08",
+      "risk_score": 0.9999269776784417,
+      "risk_tier": "high",
+      "recommended_action": "Suggest safer return spot, require return photo, verify lock closure, keep caution until owner/admin confirmation if needed.",
+      "prior_month_theft_count": 9,
+      "prior_3_month_theft_count": 28,
+      "cumulative_prior_theft_count": 49,
+      "observed_current_month_theft_count": 6,
+      "distance_to_sample_center_km": 0.8898
+    }
+  ]
+}

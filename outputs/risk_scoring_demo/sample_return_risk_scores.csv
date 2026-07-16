@@ -1,0 +1,4 @@
+demo_case,return_month,return_lat,return_lon,grid_cell_id,risk_score,risk_tier,recommended_action,prior_month_theft_count,prior_3_month_theft_count,cumulative_prior_theft_count,observed_current_month_theft_count,distance_to_sample_center_km
+low-risk example,2024-12,51.4825,-0.1625,00_01,0.016685590433835783,low,Accept normal return flow.,0,0,0,0,3.9351
+medium-risk example,2024-11,51.4925,-0.0825,02_17,0.3656084205735451,medium,Accept return with return photo and clear responsibility reminder.,1,3,9,0,2.9986
+high-risk example,2024-10,51.5125,-0.1275,06_08,0.9999269776784417,high,"Suggest safer return spot, require return photo, verify lock closure, keep caution until owner/admin confirmation if needed.",9,28,49,6,0.8898

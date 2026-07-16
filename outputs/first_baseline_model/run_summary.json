@@ -1,0 +1,41 @@
+{
+  "input_file": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\data\\processed\\grid_month_bicycle_theft_risk_2024.csv",
+  "train_months": [
+    "2024-01",
+    "2024-09"
+  ],
+  "test_months": [
+    "2024-10",
+    "2024-12"
+  ],
+  "train_rows": 1980,
+  "test_rows": 660,
+  "train_positive_rows": 540,
+  "test_positive_rows": 168,
+  "target": "is_high_risk",
+  "numeric_features": [
+    "month_number",
+    "quarter",
+    "grid_row",
+    "grid_col",
+    "center_lat",
+    "center_lon",
+    "distance_to_sample_center_km",
+    "prior_month_theft_count",
+    "prior_3_month_theft_count",
+    "cumulative_prior_theft_count"
+  ],
+  "categorical_features": [
+    "season"
+  ],
+  "leakage_excluded_features": [
+    "bicycle_theft_count"
+  ],
+  "rule_threshold_prior_3_month_theft_count": 3,
+  "outputs": {
+    "metrics": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\outputs\\first_baseline_model\\metrics.csv",
+    "test_predictions": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\outputs\\first_baseline_model\\test_predictions.csv",
+    "logistic_coefficients": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\outputs\\first_baseline_model\\logistic_coefficients.csv",
+    "model": "C:\\Users\\Daniel\\.codex\\visualizations\\2026\\07\\13\\019f5a67-50d9-7362-8be2-20c693cc65f1\\industrial-machine-learning-project\\models\\logistic_regression_risk_baseline.pkl"
+  }
+}

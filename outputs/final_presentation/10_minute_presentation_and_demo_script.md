@@ -26,19 +26,27 @@ python demo_app/smoke_test.py
 
 ResponsibleBikeSharing is a P2P bike-sharing app for Switzerland. The question is whether private owners can trust the system enough to list their bikes.
 
-### 0:45-1:30 - Problem
+### 0:45-1:45 - Problem + math
 
-Unsafe returns are the risk: late return, wrong return zone, damage, or theft. This matters because owner trust decides whether the marketplace can exist.
+Unsafe return risk is the target. The model estimates `P(unsafe_return_event = 1 | x)`, where `x` includes return location, time context, local risk history, and bike/trip context.
 
-### 1:30-2:15 - Solution
+### 1:45-2:45 - Dataset
 
-The model outputs a risk tier from the return context. Low risk keeps the normal flow, medium risk asks for a photo and reminder, and high risk asks for safer return guidance plus verification.
+The first dataset is a proxy: 2024 UK Police bicycle-theft records. It has 2,850 raw records and 2,640 processed grid-month rows.
 
-### 2:15-3:15 - Model result
+### 2:45-3:30 - Flow
 
-The selected model is logistic regression. Key results: F1 0.575, ROC-AUC 0.813, average precision 0.571, Precision@Top20% 0.629. It is a good first model because it is explainable.
+Show the project flow guide: raw data, processing, MLflow training, evaluation, and demo API.
 
-### 3:15-7:30 - Live demo
+### 3:30-4:30 - Models
+
+I trained logistic regression, random forest, and gradient boosting. Logistic regression is selected because it is explainable and has the best balance for ranking risky cases.
+
+### 4:30-5:15 - Solution
+
+The risk score changes the return flow: normal return, photo reminder, or stronger lock/photo verification.
+
+### 5:15-8:30 - Live demo
 
 Show three examples:
 
@@ -48,6 +56,6 @@ Show three examples:
 
 Say clearly: the user chooses location and time; the model outputs the risk.
 
-### 7:30-8:30 - Close
+### 8:30-9:00 - Close
 
-The demo is feasible. Production should collect real Swiss app labels and retrain on real unsafe_return_event outcomes. Source code is in the public GitHub repo.
+The demo is feasible. Production should collect real Swiss app labels and retrain on real `unsafe_return_event` outcomes.

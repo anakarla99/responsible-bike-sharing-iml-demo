@@ -91,11 +91,13 @@ The current dataset is a proxy. It proves the research and modeling workflow, bu
 ## Final rehearsal order for the short deck
 
 1. Slide 1: say the domain in one sentence.
-2. Slide 2: say the problem and why it matters.
-3. Slide 3: explain the solution flow.
-4. Slide 4: show only the key model result numbers.
-5. Slide 5: open the live demo and show high, medium, and low risk.
-6. Slide 6: close with the recommendation and source-code link.
+2. Slide 2: explain the math target: `P(unsafe_return_event = 1 | x)`.
+3. Slide 3: explain the dataset and proxy limitation.
+4. Slide 4: use the flow guide as the project map.
+5. Slide 5: name the three trained models and selected model.
+6. Slide 6: explain how risk changes the return flow.
+7. Slide 7: open the live demo and show high, medium, and low risk.
+8. Slide 8: close with the recommendation and source-code link.
 
 ## Live demo talking points
 

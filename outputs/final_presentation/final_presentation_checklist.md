@@ -88,17 +88,14 @@ The current dataset is a proxy. It proves the research and modeling workflow, bu
 - Wired: Spinlister P2P bicycle rental marketplace coverage.
 - UK Police API: street-level bicycle-theft data source.
 
-## Final rehearsal order
+## Final rehearsal order for the short deck
 
-1. Start with the owner trust problem.
-2. Explain why similar services validate demand but not P2P trust.
-3. Define unsafe return risk clearly.
-4. Open the live demo and show high, medium, and low risk return decisions.
-5. Explain why demographics are excluded.
-6. Present the dataset as a proxy.
-7. Defend logistic regression with ranking metrics.
-8. Show the economic boundary.
-9. Close with the recommendation to build the app with owner protection first.
+1. Slide 1: say the domain in one sentence.
+2. Slide 2: say the problem and why it matters.
+3. Slide 3: explain the solution flow.
+4. Slide 4: show only the key model result numbers.
+5. Slide 5: open the live demo and show high, medium, and low risk.
+6. Slide 6: close with the recommendation and source-code link.
 
 ## Live demo talking points
 

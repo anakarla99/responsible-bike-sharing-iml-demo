@@ -51,6 +51,16 @@ The selected model is logistic regression because it is interpretable and has th
 - Medium risk: return photo plus responsibility reminder.
 - High risk: safer return guidance plus lock/photo verification.
 
+## Is it worth making?
+
+It is worth making as a controlled pilot, not as an immediate full production launch. The prototype shows that the ML workflow, demo app, and product behavior are feasible. The business case becomes stronger if the model prevents enough losses to cover support, verification, insurance, and user-friction costs.
+
+Economic scenarios from the project:
+
+- Conservative: -252 CHF per month.
+- Base: +367 CHF per month.
+- Optimistic: +3,786 CHF per month.
+
 ## Technologies used
 
 - Backend demo: Python standard-library web server with JSON API endpoints.

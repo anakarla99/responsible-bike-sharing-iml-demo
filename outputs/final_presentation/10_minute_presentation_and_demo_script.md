@@ -50,7 +50,7 @@ I trained logistic regression, random forest, and gradient boosting. Logistic re
 
 The risk score changes the return flow: normal return, photo reminder, or stronger lock/photo verification.
 
-### 5:25-8:40 - Live demo
+### 5:25-8:20 - Live demo
 
 Show three examples:
 
@@ -60,6 +60,10 @@ Show three examples:
 
 Say clearly: the user chooses location and time; the model outputs the risk.
 
-### 8:40-9:00 - Close
+### 8:20-9:20 - Is it worth making?
+
+The honest answer is yes for a controlled pilot, but not yet for a full launch. The economics can be positive, but only if the model reduces real losses without adding too much friction.
+
+### 9:20-10:00 - Close
 
 The demo is feasible. Production should collect real Swiss app labels and retrain on real `unsafe_return_event` outcomes.

@@ -52,6 +52,8 @@ I trained and compared simple risk models on a processed proxy dataset built fro
 - Precision at top-risk 20 percent: 0.629.
 - Recall at top-risk 20 percent: 0.494.
 - Base economic scenario: +367 CHF per month.
+- Conservative economic scenario: -252 CHF per month.
+- Optimistic economic scenario: +3,786 CHF per month.
 
 ## Full model comparison
 
@@ -112,7 +114,8 @@ The current dataset is a proxy. It proves the research and modeling workflow, bu
 6. Slide 6: name the three trained models and selected model.
 7. Slide 7: explain how risk changes the return flow.
 8. Slide 8: open the live demo and show high, medium, and low risk.
-9. Slide 9: close with the recommendation and source-code link.
+9. Slide 9: answer whether the app is worth making.
+10. Slide 10: close with the recommendation and source-code link.
 
 ## Live demo talking points
 
@@ -123,3 +126,4 @@ The current dataset is a proxy. It proves the research and modeling workflow, bu
 - 2024 is historical proxy training data. The date/time field shows how the real app would collect newer live return data for future retraining.
 - MLflow panel: shows model comparison and why logistic regression was selected.
 - Economics panel: shows when the model creates positive value.
+- If asked whether the app is worth making: say it is worth piloting, but full launch needs real Swiss labels and validation.

@@ -38,7 +38,11 @@ The app asks for return location and date/time. The model outputs the risk tier,
 
 Show central station as high risk, campus as medium risk, and residential park as low risk. Say clearly that the user chooses the context; the model outputs the risk.
 
-### 9. Close
+### 9. Is it worth making?
+
+The answer is yes for a controlled pilot, but not yet for a full launch. The economics can be positive in the base and optimistic scenarios, but production still needs real Swiss labels, fairness checks, legal review, and user testing.
+
+### 10. Close
 
 The demo is feasible, but production needs real Swiss `unsafe_return_event` labels from the app. The next step is collecting those outcomes and retraining the model.
 
@@ -49,4 +53,5 @@ The demo is feasible, but production needs real Swiss `unsafe_return_event` labe
 - Dataset, math, features, and modeling method: slides 2-6.
 - Well-structured solution overview: slides 5 and 7.
 - Live demo: slide 8.
-- Source code link: slides 1 and 9.
+- Business recommendation: slide 9.
+- Source code link: slides 1 and 10.

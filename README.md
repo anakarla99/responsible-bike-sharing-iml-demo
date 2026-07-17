@@ -12,6 +12,7 @@ This folder is separate from the BikeApp codebase. It is for course research, da
 - `data/raw/` - downloaded original data.
 - `data/processed/` - cleaned modeling tables.
 - `demo_app/` - deployable frontend/backend demo for the 10-minute presentation.
+- `app/` - Sites/Next deployment version using saved MLflow outputs.
 - `outputs/final_presentation/` - final pitch deck, speaker script, checklist, and QA contact sheet.
 
 ## Key Documents
@@ -102,3 +103,7 @@ Open:
 ```text
 http://127.0.0.1:8000
 ```
+
+## Deployment Demo
+
+The root-level Next app is used for the hosted demo. It keeps the same dashboard, metrics, economic scenarios, and low/medium/high return actions, but uses saved MLflow prediction outputs instead of loading the Python pickle model at runtime.

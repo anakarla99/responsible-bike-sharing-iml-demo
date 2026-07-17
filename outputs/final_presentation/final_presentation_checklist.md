@@ -40,6 +40,8 @@ I trained and compared simple risk models on a processed proxy dataset built fro
 
 - Raw records: 2,850 bicycle-theft events.
 - Processed modeling rows: 2,640 grid-month rows.
+- Features used: month/quarter/season, grid location, center latitude/longitude, distance to sample center, and prior local theft counts.
+- Features not used: name, gender, nationality, language, home address, or demographic identity.
 - Selected model: logistic regression.
 - Accuracy: 0.724.
 - Precision: 0.473.
@@ -64,6 +66,7 @@ I trained and compared simple risk models on a processed proxy dataset built fro
 - Business objective: reduce unsafe returns per 1,000 reservations without blocking normal users.
 - ML objective: rank rental/return contexts by probability of unsafe return risk.
 - Target variable: proxy high-risk bicycle-theft grid-month, later replaced by real `unsafe_return_event`.
+- Feature engineering: location grid, seasonality, urban concentration, and local historical risk signals.
 - Baseline/modeling work: logistic regression, random forest, gradient boosting.
 - Experiment tracking: MLflow comparison outputs and saved models.
 - Technical metrics: accuracy, precision, recall, F1, ROC-AUC, average precision, precision@top20%, recall@top20%.
@@ -80,6 +83,17 @@ Shared bike usage is already familiar to Swiss and European users. The risk is d
 
 The current dataset is a proxy. It proves the research and modeling workflow, but the final production model needs real ResponsibleBikeSharing reservation outcomes.
 
+## Risks of making the app
+
+- Data risk: London theft records may not represent Swiss P2P bike returns.
+- Model risk: false positives create unnecessary friction; false negatives miss risky returns.
+- Fairness and privacy risk: location-based risk can still affect neighborhoods unevenly, even without demographic features.
+- Business risk: verification costs and user friction may be higher than the avoided losses at low volume.
+- Operations risk: disputes, damage claims, late returns, and owner support need clear processes.
+- Hardware risk: GPS, smart locks, Bluetooth, and phone location can fail.
+- Legal risk: deposits, insurance, liability, and Swiss/EU privacy rules need review.
+- Marketplace risk: the app needs enough owners and renters at the same time to work.
+
 ## Sources used
 
 - PubliBike: how-it-works service information.
@@ -93,11 +107,12 @@ The current dataset is a proxy. It proves the research and modeling workflow, bu
 1. Slide 1: say the domain in one sentence.
 2. Slide 2: explain the math target: `P(unsafe_return_event = 1 | x)`.
 3. Slide 3: explain the dataset and proxy limitation.
-4. Slide 4: use the flow guide as the project map.
-5. Slide 5: name the three trained models and selected model.
-6. Slide 6: explain how risk changes the return flow.
-7. Slide 7: open the live demo and show high, medium, and low risk.
-8. Slide 8: close with the recommendation and source-code link.
+4. Slide 4: explain the features used and features excluded.
+5. Slide 5: use the flow guide as the project map.
+6. Slide 6: name the three trained models and selected model.
+7. Slide 7: explain how risk changes the return flow.
+8. Slide 8: open the live demo and show high, medium, and low risk.
+9. Slide 9: close with the recommendation and source-code link.
 
 ## Live demo talking points
 

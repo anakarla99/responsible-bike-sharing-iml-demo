@@ -22,31 +22,35 @@ python demo_app/smoke_test.py
 
 ## Timing
 
-### 0:00-0:45 - Domain
+### 0:00-0:40 - Domain
 
 ResponsibleBikeSharing is a P2P bike-sharing app for Switzerland. The question is whether private owners can trust the system enough to list their bikes.
 
-### 0:45-1:45 - Problem + math
+### 0:40-1:30 - Problem + math
 
 Unsafe return risk is the target. The model estimates `P(unsafe_return_event = 1 | x)`, where `x` includes return location, time context, local risk history, and bike/trip context.
 
-### 1:45-2:45 - Dataset
+### 1:30-2:15 - Dataset
 
 The first dataset is a proxy: 2024 UK Police bicycle-theft records. It has 2,850 raw records and 2,640 processed grid-month rows.
 
-### 2:45-3:30 - Flow
+### 2:15-3:05 - Features
+
+The features used now are time context, location grid, distance to the sample center, and recent local theft history. I did not use demographic identity features, because that could push the model in the wrong direction.
+
+### 3:05-3:50 - Flow
 
 Show the project flow guide: raw data, processing, MLflow training, evaluation, and demo API.
 
-### 3:30-4:30 - Models
+### 3:50-4:45 - Models
 
 I trained logistic regression, random forest, and gradient boosting. Logistic regression is selected because it is explainable and has the best balance for ranking risky cases.
 
-### 4:30-5:15 - Solution
+### 4:45-5:25 - Solution
 
 The risk score changes the return flow: normal return, photo reminder, or stronger lock/photo verification.
 
-### 5:15-8:30 - Live demo
+### 5:25-8:40 - Live demo
 
 Show three examples:
 
@@ -56,6 +60,6 @@ Show three examples:
 
 Say clearly: the user chooses location and time; the model outputs the risk.
 
-### 8:30-9:00 - Close
+### 8:40-9:00 - Close
 
 The demo is feasible. Production should collect real Swiss app labels and retrain on real `unsafe_return_event` outcomes.
